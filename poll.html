@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Poll</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+  <div class="inner">
+    <a class="site-title" href="index.html">My Site</a>
+    <nav>
+      <a href="index.html">Blog</a>
+      <a href="poll.html">Poll</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div id="poll-container">
+    <p class="empty-message">투표 기능은 준비 중입니다. (Firebase 연동 전 임시 비활성화 상태)</p>
+  </div>
+</main>
+
+<!--
+  Firebase 연동 시 아래 script 블록의 주석을 해제하고,
+  js/firebase-config.js에 실제 프로젝트 설정값을 채운 뒤
+  위 placeholder <p> 태그를 지우세요.
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+  import { firebaseConfig } from "./js/firebase-config.js";
+  initializeApp(firebaseConfig);
+
+  import("./js/poll.js").then((mod) => mod.renderAllPolls());
+</script>
+-->
+
+</body>
+</html>
